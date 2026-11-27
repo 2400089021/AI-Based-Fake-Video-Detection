@@ -1,7 +1,0 @@
-flask
-opencv-python
-torch
-torchvision
-mlflow
-pillow
-numpy
