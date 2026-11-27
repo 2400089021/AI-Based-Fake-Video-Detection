@@ -156,7 +156,14 @@ These results are based on a limited dataset and do not represent guaranteed rea
 ## Disclaimer
 This project is developed as an academic research prototype. Its predictions are intended to assist preliminary video analysis and should not be treated as definitive proof of video authenticity.
 
-## Author
-**M. Harika**  
-Artificial Intelligence and Data Science  
+## Project Team
+
+This project was developed collaboratively by:
+
+- M. Harika
+- B. Hemanth Varma
+
+## Institution
+
 Koneru Lakshmaiah Education Foundation (KLEF)
+Department of Artificial Intelligence and Data Science
