@@ -9,3 +9,4 @@ mlflow.db
 
 models/*.pth
 *.log
+app_backup.py
